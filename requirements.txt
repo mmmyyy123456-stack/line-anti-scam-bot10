@@ -1,0 +1,8 @@
+Flask
+line-bot-sdk==3.5.0
+transformers
+torch
+gunicorn
+openai-whisper
+edge-tts
+ffmpeg-python
